@@ -74,14 +74,3 @@ Includes:
 - **Jupyter Notebooks** – EDA & analysis
 - **PDF** – Final stakeholder-ready documentation
 
----
-
-## 👨‍💼 Author
-
-**Saptarshi Karmakar**  
-[GitHub Profile](https://github.com/Saptarshi014)  
-[LinkedIn Profile](https://www.linkedin.com/in/saptarshi-karmakar-530720336/)
-
----
-
-### 🌟 Star this repo if you found it insightful or want to reuse the framework!
